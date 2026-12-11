@@ -31,5 +31,5 @@ Kombiniert man den **Amplitudengang $\vert{}A(\omega)\vert{}$** von Song A mit d
 **Curious how I discovered this in practice back in the 1990s — inspired by two legends of audio engineering, Udo Petscher and Jörg Panzer — and how you can apply it to your own loudspeakers and DSPs today?**  
 **Neugierig, wie ich genau das Anfang der 1990er-Jahre in der Praxis herausgefunden habe – inspiriert von zwei Legenden der Audiotechnik, Udo Petscher und Jörg Panzer – und wie du es heute selbst in deinen Lautsprechern und DSPs umsetzt?**
 
-* 🇩🇪 **[Weiterlesen auf Deutsch (`DE/README.md`)](./DE/README.md)** – *Vergiss den Frequenzgang: Phasenlinearität, Psychoakustik und das Geheimnis hinter „messtechnisch kaputten“ Lautsprechern*
+* 🇩🇪 **[Weiterlesen auf Deutsch (`DE/Readme.md`)](./DE/Readme.md)** – *Vergiss den Frequenzgang: Phasenlinearität, Psychoakustik und das Geheimnis hinter „messtechnisch kaputten“ Lautsprechern*
 * 🇬🇧 **[Continue reading in English (`EN/Readme.md`)](./EN/Readme.md)** – *Forget Frequency Response: Phase Linearity, Psychoacoustics, and the Secret Behind "Technically Broken" Loudspeakers*
